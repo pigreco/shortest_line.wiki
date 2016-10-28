@@ -29,7 +29,7 @@ STEP 4: trasformare in WKT
 geom_to_wkt( shortest_line( $geometry ,  geometry( get_feature( 'linea_1','id','1'))))
 ```
 
-STEP 5: creare un nuovo campo testo (255) e popolarlo con lo STEP 4
+STEP 5: creare un nuovo campo (wkt_short) testo (255) e popolarlo con lo STEP 4
 ```
 id | wkt_short
 --- | ---
