@@ -31,7 +31,6 @@ geom_to_wkt( shortest_line( $geometry ,  geometry( get_feature( 'linea_1','id','
 
 STEP 5: creare un nuovo campo (wkt_short) testo (255) e popolarlo con lo STEP 4
 
-```
 |id|wkt_short|
 |---|---|
 |1|LineString (2374721.34451647 4221173.95495503, 2374747.12450154 4221073.54869737)|
@@ -39,8 +38,6 @@ STEP 5: creare un nuovo campo (wkt_short) testo (255) e popolarlo con lo STEP 4
 |3|LineString (2375216.78537297 4221255.95895887, 2375105.47321592 4221305.36488953)|
 |4|LineString (2375466.21421797 4221809.48598475, 2375657.31309225 4221534.57181474)|
 |5|LineString (2375734.43564718 4221049.24053253, 2375575.50287336 4221477.70373576)|
-```
-
 
 ***
 
