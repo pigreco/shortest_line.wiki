@@ -46,3 +46,10 @@ STEP 5: creare un nuovo campo (wkt_short) testo (255) e popolarlo con lo STEP 4
 STEP 6: esportare il layer punti in formato CSV;
 
 STEP 7: importare il file CSV (step 6) con *'aggiungi layer testo delimitato'* e selezionare geometria WKT
+
+***
+
+##per calcolare direttamente la distanza:
+```
+distance( $geometry ,  geometry( get_feature( 'linea_1','id','1')))
+```
