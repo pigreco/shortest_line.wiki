@@ -62,3 +62,8 @@ ecco la tabella attributo:
 |3|121.78|
 |4|334.81|
 |5|456.99|
+
+
+***
+## oppure creare direttamente l'etichetta:
+
