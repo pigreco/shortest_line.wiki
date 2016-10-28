@@ -67,3 +67,4 @@ ecco la tabella attributo:
 ***
 ## oppure creare direttamente l'etichetta:
 
+<img src ="https://github.com/pigreco/shortest_line/blob/master/label_distance.jpg">
