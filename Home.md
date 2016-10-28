@@ -53,3 +53,12 @@ STEP 7: importare il file CSV (step 6) con *'aggiungi layer testo delimitato'* e
 ```
 distance( $geometry ,  geometry( get_feature( 'linea_1','id','1')))
 ```
+ecco la tabella attributo:
+
+|id|lungh|
+|---|---|
+|1|103.66|
+|2|297.75|
+|3|121.78|
+|4|334.81|
+|5|456.99|
