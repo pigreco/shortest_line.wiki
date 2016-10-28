@@ -44,8 +44,8 @@ STEP 5: creare un nuovo campo (wkt_short) testo (255) e popolarlo con lo STEP 4
 
 ***
 
-# come tracciare le linee di minor distanza
+## come tracciare le linee di minor distanza
 
 STEP 6: esportare il layer punti in formato CSV;
 
-STEP 7: importare il file CSV (step 6) con 'aggiungi layer testo delimitato' e selezionare geometria WKT
+STEP 7: importare il file CSV (step 6) con *'aggiungi layer testo delimitato'* e selezionare geometria WKT
